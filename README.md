@@ -6,10 +6,9 @@ In this repo we will have a look at dimensionality reduction.
 
 Please work in pairs through all the notebooks in this particular order:
 
-1. []()
-2. []()
-3. []()
-4. []()
+1. [Principal Component Analysis](1_Principal_Component_Analysis.ipynb)
+2. [SOLUTION to Principal Component Analysis](2_Principal_Component_Analysis_SOLUTION.ipynb)
+3. [t-SNE](3_t_SNE.ipynb)
 
 
 ## Environment
