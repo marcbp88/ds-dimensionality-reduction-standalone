@@ -18,7 +18,7 @@ In the first notebook you will see a short hands-on introduction to the principa
 Use the [requirements](requirements.txt) file in this repo to create a new environment.
 
 ```BASH
-pyenv local 3.8.5
+pyenv local 3.9.4
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
