@@ -17,7 +17,7 @@ In the first notebook you will see a short hands-on introduction to the principa
 In order to create the environment for this repo you can either use `make setup` or use the [requirements](requirements.txt) file in this repo:
 
 ```BASH
-pyenv local 3.9.4
+pyenv local 3.11.3
 python -m venv .venv
 source .venv/bin/activate
 pip install --upgrade pip
