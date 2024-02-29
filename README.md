@@ -1,3 +1,5 @@
+[![Shipping files](https://github.com/neuefische/ds-dimensionality-reduction/actions/workflows/workflow-02.yml/badge.svg?branch=main&event=workflow_dispatch)](https://github.com/neuefische/ds-dimensionality-reduction/actions/workflows/workflow-02.yml)
+
 # Dimensionality Reduction
 
 In this repo we will have a look at dimensionality reduction.
